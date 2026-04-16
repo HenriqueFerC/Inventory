@@ -10,6 +10,6 @@ import java.util.Optional;
 public interface IProductRepository {
     ProductDomain save(ProductDomain productDomain);
     Optional<ProductDomain> findById(Integer id);
-    List<ProductDomain> findAll(Pageable pageable);
+    Page<ProductDomain> findAll(Pageable pageable);
     Page<ProductDomain> findAllByProductName(String productName, Pageable pageable);
 }

@@ -31,7 +31,7 @@ public class ProductService {
                 .orElseThrow(() -> new BadCredentialsException("Product not found!"));
     }
 
-    public List<ProductDomain> getAllProducts(Pageable pageable) {
+    public Page<ProductDomain> getAllProducts(Pageable pageable) {
         return productRepository.findAll(pageable);
     }
 
