@@ -10,4 +10,5 @@ public interface IProductService {
     Page<ProductDomain> getAllProducts(Pageable pageable);
     Page<ProductDomain>  getAllProductsByName(String productName,Pageable pageable);
     ProductDomain updateProduct(Integer id, ProductDomain productDomain);
+    void deleteProduct(Integer id);
 }

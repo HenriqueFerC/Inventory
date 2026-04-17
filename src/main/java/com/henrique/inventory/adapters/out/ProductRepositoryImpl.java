@@ -44,4 +44,9 @@ public class ProductRepositoryImpl implements IProductRepository {
         return productJpaRepository.findAllByProductName(productName, pageable)
                 .map(productMapper::entityToDomain);
     }
+
+    @Override
+    public void deleteProduct(Integer id) {
+        productJpaRepository.deleteById(id);
+    }
 }

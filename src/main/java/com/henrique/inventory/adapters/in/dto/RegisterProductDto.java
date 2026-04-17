@@ -7,6 +7,7 @@ public record RegisterProductDto(
          String productName,
          String description,
          BigDecimal price,
+         Integer stock,
          LocalDate expirationDate
 ) {
 }

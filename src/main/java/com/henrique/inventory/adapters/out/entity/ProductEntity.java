@@ -1,9 +1,6 @@
 package com.henrique.inventory.adapters.out.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -20,11 +17,12 @@ import java.time.LocalDate;
 @Table(name = "products")
 public class ProductEntity {
     @Id
-    @GeneratedValue
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
     private String productName;
     private String description;
     private BigDecimal price;
+    private Integer stock;
     private LocalDate expirationDate;
 
 }
